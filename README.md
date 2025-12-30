@@ -20,7 +20,7 @@ The app is keyboard‑driven, configurable via Lua, and supports rich, ANSI‑co
 - Three‑pane navigation (parent/current/preview) with fast sorting and filtering
 - Keyboard‑driven UX with multi‑key sequences and a which‑key overlay
 - Lua configuration: themes, keymaps, actions, and a programmable previewer
-- External command integration: captured output or fully interactive shells
+- External command integration: captured output or fully interactive shells (see [Shell Integration Guide](docs/shell_integration.md))
 - File operations: add/rename/delete; multi‑select with copy/move/paste
 - Marks: save and jump to directories with single keystrokes
 - Display modes: absolute vs. friendly sizes/dates; toggle hidden files
